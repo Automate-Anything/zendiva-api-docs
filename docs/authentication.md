@@ -41,7 +41,7 @@ returns `403 insufficient_scope`. Grant only what an integration needs.
 | `write:webhooks` | Register and delete webhook endpoints, rotate their signing secret |
 | `read:reviews` | Read published reviews |
 | `read:loyalty` | Read reward points |
-| `read:leads` | Read leads (the Growth list) and each location's lead statuses |
+| `read:leads` | Read leads (the Leads list) and each location's lead statuses |
 | `write:leads` | Add leads, change their status (never Booked or Purchased), owner, follow-up, value and campaign, and add notes |
 
 ## Locations

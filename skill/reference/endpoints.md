@@ -634,7 +634,7 @@ Success: `200`
 
 Scope: `read:leads (read), write:leads (add/update/notes)`
 
-**List leads.** The leads at the key's locations (the business's Growth list: everyone who reached out to a location and has not booked or bought, plus the ones who did, which are `won`), most recently changed first. Filter by location, status, state, "needs a reply" or customer. To keep your own system in step, page through `updated_since=<the time your previous sync started>`.
+**List leads.** The leads at the key's locations (the business's Leads list: everyone who reached out to a location and has not booked or bought, plus the ones who did, which are `won`), most recently changed first. Filter by location, status, state, "needs a reply" or customer. To keep your own system in step, page through `updated_since=<the time your previous sync started>`.
 
 Parameters:
 - `location_id` (query) - Restrict to a single location. Must be one the key can access.

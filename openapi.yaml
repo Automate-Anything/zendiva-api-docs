@@ -49,7 +49,7 @@ tags:
   - name: Waitlist
     description: The appointment waitlist. When the day a customer wants is full, add them; they are texted the moment a matching opening appears.
   - name: Leads
-    description: The business's leads (the Growth list), per location. Read them, add one, change status, owner, follow-up, value and campaign, add notes.
+    description: The business's leads (the Leads list), per location. Read them, add one, change status, owner, follow-up, value and campaign, add notes.
   - name: Webhooks
     description: Outbound event subscriptions. Register an https URL and receive signed booking, payment, contact and lead events.
 
@@ -1649,7 +1649,7 @@ paths:
       tags: [Leads]
       summary: List leads
       description: >
-        The leads at the key's locations (the business's Growth list: everyone who
+        The leads at the key's locations (the business's Leads list: everyone who
         reached out to a location and has not booked or bought, plus the ones who
         did, which are `won`), most recently changed first. Filter by location,
         status, state, "needs a reply" or customer. To keep your own system in step,
@@ -2065,7 +2065,7 @@ components:
         "write:webhooks": "Register and delete webhook endpoints, rotate their signing secret"
         "read:reviews": "Read published reviews"
         "read:loyalty": "Read reward points"
-        "read:leads": "Read leads (the Growth list) and each location's lead statuses"
+        "read:leads": "Read leads (the Leads list) and each location's lead statuses"
         "write:leads": "Add leads, change their status (never Booked or Purchased), owner, follow-up, value and campaign, and add notes"
 
   parameters:
@@ -2775,7 +2775,7 @@ components:
             note: { type: string, nullable: true }
             done_at: { type: string, format: date-time, nullable: true }
             set_by: { type: string, enum: [person, auto], description: "`auto` = the business's automatic follow-ups set it." }
-        needs_reply: { type: boolean, description: "True when the lead is open, they wrote or called, and nobody answered yet (the Growth screen's Needs a reply)." }
+        needs_reply: { type: boolean, description: "True when the lead is open, they wrote or called, and nobody answered yet (the Leads screen's Needs a reply)." }
         last_inbound:
           type: object
           nullable: true

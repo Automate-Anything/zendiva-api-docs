@@ -6,7 +6,7 @@ Read the business's leads, add one from your ad tool or website, work it (status
 
 A lead is someone who reached out to a location (a text, a WhatsApp message, a call, a
 web chat, a website form) and has not booked or bought yet. The business works them in
-its Growth list: answer everyone who **needs a reply**, work the **follow-ups due**, and
+its Leads list: answer everyone who **needs a reply**, work the **follow-ups due**, and
 move each person through its statuses until they book.
 
 - **Leads belong to a location.** A person has at most one open lead per location. A
