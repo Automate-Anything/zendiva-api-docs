@@ -1,11 +1,11 @@
 # SEO and AI-discoverability decisions
 
-This file records the search and AI-discoverability work on the Booking Pro API
+This file records the search and AI-discoverability work on the Zendiva API
 docs, with the reasoning behind each change. Read it before changing
 `robots.txt`, `sitemap.xml`, canonical logic, structured data, or public copy.
 
 The docs site is built from the `api-docs/` app in the main monorepo and deploys
-to `developers.bookingpro.ai` (Cloudflare Pages, from `dev`). This public repo
+to `developers.zendiva.com` (Cloudflare Pages, from `dev`). This public repo
 mirrors the spec, the guides, and the agent skill.
 
 ## 2026-09-11: Made the docs site and repo findable by Google and AI models
@@ -48,7 +48,7 @@ files. Adding a docs page adds it to the sitemap automatically.
 
 **Still needs a human (GitHub repo settings, cannot be done from code):**
 
-- Set the repo **description**, **homepage** (`https://developers.bookingpro.ai`),
+- Set the repo **description**, **homepage** (`https://developers.zendiva.com`),
   and **topics** (e.g. `api`, `rest-api`, `openapi`, `booking`, `scheduling`,
   `salon-software`, `agent-skill`). These three fields are how the repo itself is
   found on GitHub and in search results; they are currently empty.

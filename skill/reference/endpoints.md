@@ -1,4 +1,4 @@
-# Booking Pro API - Endpoint Catalog
+# Zendiva API - Endpoint Catalog
 
 Base URL: `https://api.bookingpro.ai/api/v1`
 Auth: `Authorization: Bearer bp_sk_live_...` on every request.
@@ -583,7 +583,7 @@ Success: `200`
 
 Scope: `read:waitlist (read), write:waitlist (add/cancel)`
 
-**Add a customer to the waitlist.** When the day (or time) a customer wants is full, put them on the location's appointment waitlist instead. The moment a matching opening appears, Booking Pro texts them a one-tap link to take it, or books it for them when you send `auto_book_ok: true` and the location allows automatic booking. The entry is the same one the booking page's "Join the waitlist" creates.
+**Add a customer to the waitlist.** When the day (or time) a customer wants is full, put them on the location's appointment waitlist instead. The moment a matching opening appears, Zendiva texts them a one-tap link to take it, or books it for them when you send `auto_book_ok: true` and the location allows automatic booking. The entry is the same one the booking page's "Join the waitlist" creates.
 
 Name the customer with `contact_id`, or send their `phone` (plus `first_name` / `last_name` / `email` if you have them): an existing contact with that phone is used as it is, otherwise a new contact is created, exactly like `POST /contacts`.
 
@@ -733,7 +733,7 @@ Success: `200`
 
 Scope: `read:webhooks (read), write:webhooks (create/delete/rotate secret)`
 
-**Register a webhook endpoint.** Register an https URL to receive events. Booking Pro POSTs a JSON body for each subscribed event, signed with HMAC-SHA256 in the `X-BookingPro-Signature` header (`sha256=<hex>`) using the `secret` returned here. Verify every delivery by recomputing the HMAC of the raw request body with that secret. Each delivery also carries a unique `X-BookingPro-Event-Id` you can use to deduplicate. The `secret` is shown ONLY in this response. Subscribe to specific event types, or `"*"` for all. Send an `Idempotency-Key` so a retried create does not register twice. The body of every delivery is a `WebhookEvent`; payment events carry `amount_cents`, `tip_cents` and their `currency` (uppercase ISO 4217).
+**Register a webhook endpoint.** Register an https URL to receive events. Zendiva POSTs a JSON body for each subscribed event, signed with HMAC-SHA256 in the `X-BookingPro-Signature` header (`sha256=<hex>`) using the `secret` returned here. Verify every delivery by recomputing the HMAC of the raw request body with that secret. Each delivery also carries a unique `X-BookingPro-Event-Id` you can use to deduplicate. The `secret` is shown ONLY in this response. Subscribe to specific event types, or `"*"` for all. Send an `Idempotency-Key` so a retried create does not register twice. The body of every delivery is a `WebhookEvent`; payment events carry `amount_cents`, `tip_cents` and their `currency` (uppercase ISO 4217).
 
 Parameters:
 - `Idempotency-Key` (header) - A unique key you generate per logical create. Retrying with the same key returns the original result instead of creating a duplicate.

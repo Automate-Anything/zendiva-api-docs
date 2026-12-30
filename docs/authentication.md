@@ -2,7 +2,7 @@
 
 How API keys work, scopes, environments, and keeping keys safe.
 
-The Booking Pro API authenticates every request with an API key sent as a bearer token:
+The Zendiva API authenticates every request with an API key sent as a bearer token:
 
 ```
 Authorization: Bearer bp_sk_live_...

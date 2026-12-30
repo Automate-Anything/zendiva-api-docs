@@ -2,7 +2,7 @@
 
 Drop our Claude Agent Skill into your agent, or feed it Markdown.
 
-The Booking Pro API is built to be driven by LLMs and AI agents.
+The Zendiva API is built to be driven by LLMs and AI agents.
 
 ## Claude Agent Skill
 
@@ -11,8 +11,8 @@ We publish a ready-made **Agent Skill** (authored to the open
 and GitHub Copilot). It teaches an agent how to authenticate, the conventions, common
 recipes, and the full endpoint catalog, all kept in sync with this reference.
 
-- [Download the skill (.zip)](https://developers.bookingpro.ai/skill/booking-pro-api.zip): Unzip into your agent's skills directory.
-- [View SKILL.md](https://developers.bookingpro.ai/skill/booking-pro-api/SKILL.md): Read it directly.
+- [Download the skill (.zip)](https://developers.zendiva.com/skill/zendiva-api.zip): Unzip into your agent's skills directory.
+- [View SKILL.md](https://developers.zendiva.com/skill/zendiva-api/SKILL.md): Read it directly.
 
 - **Get the skill from this repo**: the [`skill/`](../skill/) folder (`SKILL.md` plus
   `reference/endpoints.md`). Copy it into your agent's skills directory.
@@ -24,8 +24,8 @@ availability, book, and manage contacts on your behalf.
 
 - Click **Copy Markdown** at the top of any page on the docs site.
 - Or append `.md` to any page's URL to fetch its Markdown.
-- [`/llms.txt`](https://developers.bookingpro.ai/llms.txt) is a compact index of the whole site.
-- [`/llms-full.txt`](https://developers.bookingpro.ai/llms-full.txt) is every page concatenated, ready to paste into a
+- [`/llms.txt`](https://developers.zendiva.com/llms.txt) is a compact index of the whole site.
+- [`/llms-full.txt`](https://developers.zendiva.com/llms-full.txt) is every page concatenated, ready to paste into a
   context window.
 
 ## A note on keys

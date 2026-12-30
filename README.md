@@ -1,15 +1,15 @@
-# Booking Pro API
+# Zendiva API
 
 REST API for salons, barbershops, spas, and wellness studios to manage availability, catalog, contacts, bookings, and stored value (gift cards, packages, memberships) programmatically.
 
-This repository is the canonical, public home of the Booking Pro API specification and documentation: the OpenAPI contract, the guide pages, and a ready-to-use AI Agent Skill.
+This repository is the canonical, public home of the Zendiva API specification and documentation: the OpenAPI contract, the guide pages, and a ready-to-use AI Agent Skill.
 
 ## Live docs
 
-- **Interactive reference and playground**: [developers.bookingpro.ai](https://developers.bookingpro.ai)
-- **In-app authenticated version**: available inside your account at [app.bookingpro.ai](https://app.bookingpro.ai) under Settings -> Developers.
-- **Product site**: [bookingpro.ai](https://bookingpro.ai)
-- **Sign in / sign up**: [app.bookingpro.ai](https://app.bookingpro.ai)
+- **Interactive reference and playground**: [developers.zendiva.com](https://developers.zendiva.com)
+- **In-app authenticated version**: available inside your account at [app.zendiva.com](https://app.zendiva.com) under Settings -> Developers.
+- **Product site**: [zendiva.com](https://zendiva.com)
+- **Sign in / sign up**: [app.zendiva.com](https://app.zendiva.com)
 
 ## Base URL
 
@@ -174,7 +174,7 @@ Every endpoint in `v1`, derived from [`openapi.yaml`](./openapi.yaml):
 | GET | `/webhooks/{id}/deliveries` | List recent deliveries for a webhook |
 <!-- generated:endpoints:end -->
 
-Each path is fully specified (parameters, request bodies, response schemas) in [`openapi.yaml`](./openapi.yaml), and rendered with an interactive playground at [developers.bookingpro.ai](https://developers.bookingpro.ai).
+Each path is fully specified (parameters, request bodies, response schemas) in [`openapi.yaml`](./openapi.yaml), and rendered with an interactive playground at [developers.zendiva.com](https://developers.zendiva.com).
 
 ## Guides
 
@@ -197,17 +197,17 @@ Readable directly on GitHub in the [`docs/`](./docs) folder:
 The API is built to be driven by LLMs and AI agents.
 
 - **AI Agent Skill** (works in Claude, Cursor, Codex, GitHub Copilot, Gemini, and any agent that reads a skills directory or an `AGENTS.md`): a ready-made, self-contained skill lives in the [`skill/`](./skill) folder of this repo: [`SKILL.md`](./skill/SKILL.md) plus [`reference/endpoints.md`](./skill/reference/endpoints.md). It is authored to the open [agentskills.io](https://agentskills.io) standard. `SKILL.md` carries the full scope table, the complete endpoint catalog, the conventions, the common recipes, and its own install instructions, so an agent can use the API from that one file.
-  - **Point your agent straight at the repo** (no download): have it read `https://raw.githubusercontent.com/Automate-Anything/bookingpro-api-docs/main/skill/SKILL.md` and `.../skill/reference/endpoints.md`. Because this repo is public, any agent can fetch those and immediately know how to call the API.
-  - **Or download the bundle**: [`https://developers.bookingpro.ai/skill/booking-pro-api.zip`](https://developers.bookingpro.ai/skill/booking-pro-api.zip), unzip, and drop the folder into your agent's skills directory (for Claude: `.claude/skills/`). A hosted copy of the file is at `https://developers.bookingpro.ai/skill/booking-pro-api/SKILL.md`.
-- **llms.txt**: [`https://developers.bookingpro.ai/llms.txt`](https://developers.bookingpro.ai/llms.txt) is a compact index of the whole docs site, and `llms-full.txt` is every page concatenated for a context window.
+  - **Point your agent straight at the repo** (no download): have it read `https://raw.githubusercontent.com/Automate-Anything/zendiva-api-docs/main/skill/SKILL.md` and `.../skill/reference/endpoints.md`. Because this repo is public, any agent can fetch those and immediately know how to call the API.
+  - **Or download the bundle**: [`https://developers.zendiva.com/skill/zendiva-api.zip`](https://developers.zendiva.com/skill/zendiva-api.zip), unzip, and drop the folder into your agent's skills directory (for Claude: `.claude/skills/`). A hosted copy of the file is at `https://developers.zendiva.com/skill/zendiva-api/SKILL.md`.
+- **llms.txt**: [`https://developers.zendiva.com/llms.txt`](https://developers.zendiva.com/llms.txt) is a compact index of the whole docs site, and `llms-full.txt` is every page concatenated for a context window.
 - **Per-page Markdown**: append `.md` to any docs page URL, or click **Copy Markdown** at the top of a page, to fetch its Markdown.
 
 More detail: [docs/ai-agents.md](./docs/ai-agents.md).
 
 ## Contributing and issues
 
-This repository is the public specification and documentation for the Booking Pro API. It is the source developers integrate against. If you spot an error, an ambiguity, or a gap in the spec or the guides, please open an issue. Issues are welcome.
+This repository is the public specification and documentation for the Zendiva API. It is the source developers integrate against. If you spot an error, an ambiguity, or a gap in the spec or the guides, please open an issue. Issues are welcome.
 
 ## License
 
-The API specification and documentation in this repository may be used freely to build integrations with Booking Pro. The Booking Pro name and service are proprietary to Automate Anything LLC. See [LICENSE](./LICENSE).
+The API specification and documentation in this repository may be used freely to build integrations with Zendiva. The Zendiva name and service are proprietary to Automate Anything LLC. See [LICENSE](./LICENSE).

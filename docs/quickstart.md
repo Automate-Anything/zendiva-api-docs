@@ -4,7 +4,7 @@ Get a key and make your first authenticated request.
 
 ## 1. Create an API key
 
-In your Booking Pro dashboard, open the left sidebar, click **Settings**, then
+In your Zendiva dashboard, open the left sidebar, click **Settings**, then
 **Developers** (you must be an owner or admin). Click **Create key**, choose the
 scopes you need, and copy the key.
 
@@ -101,4 +101,4 @@ on it, and they are texted the moment an opening appears (see
 [Waitlist](./waitlist.md)).
 
 That is the whole loop. Explore every endpoint in the
-[API reference](https://developers.bookingpro.ai/docs/api-reference/general/ping), which has an interactive playground.
+[API reference](https://developers.zendiva.com/docs/api-reference/general/ping), which has an interactive playground.

@@ -1,9 +1,9 @@
 openapi: 3.1.0
 info:
-  title: Booking Pro API
+  title: Zendiva API
   version: "1.0.0"
   description: >
-    The Booking Pro public API lets service businesses (salons, barbershops, spas,
+    The Zendiva public API lets service businesses (salons, barbershops, spas,
     wellness studios) read and manage their availability, catalog, contacts,
     bookings, and stored value (gift cards, packages, memberships) programmatically.
 
@@ -14,8 +14,8 @@ info:
     ISO 4217). Each location has its own currency (`GET /locations`), so never
     assume USD.
   contact:
-    name: Booking Pro Developer Support
-    url: https://developers.bookingpro.ai
+    name: Zendiva Developer Support
+    url: https://developers.zendiva.com
   license:
     name: Proprietary
 servers:
@@ -1497,8 +1497,8 @@ paths:
       summary: Add a customer to the waitlist
       description: >
         When the day (or time) a customer wants is full, put them on the location's
-        appointment waitlist instead. The moment a matching opening appears, Booking
-        Pro texts them a one-tap link to take it, or books it for them when you send
+        appointment waitlist instead. The moment a matching opening appears, Zendiva
+        texts them a one-tap link to take it, or books it for them when you send
         `auto_book_ok: true` and the location allows automatic booking. The entry is
         the same one the booking page's "Join the waitlist" creates.
 
@@ -1918,7 +1918,7 @@ paths:
       tags: [Webhooks]
       summary: Register a webhook endpoint
       description: >
-        Register an https URL to receive events. Booking Pro POSTs a JSON body for
+        Register an https URL to receive events. Zendiva POSTs a JSON body for
         each subscribed event, signed with HMAC-SHA256 in the
         `X-BookingPro-Signature` header (`sha256=<hex>`) using the `secret`
         returned here. Verify every delivery by recomputing the HMAC of the raw
@@ -2938,7 +2938,7 @@ components:
     WebhookEvent:
       type: object
       description: >
-        The JSON body Booking Pro POSTs to your endpoint for every event. `data`
+        The JSON body Zendiva POSTs to your endpoint for every event. `data`
         always carries the booking / location / contact fields; payment events
         (`payment.received`, `payment.refunded`) add the payment fields below.
         Money is integer minor units (cents) of `data.currency`.

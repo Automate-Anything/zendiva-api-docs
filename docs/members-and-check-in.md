@@ -3,7 +3,7 @@
 Resolve a member from a code, fob, or biometric device, and check them in.
 
 If you run a facility (a gym, a studio, a club), you can wire your own hardware,
-a kiosk, a turnstile, or a biometric face/fingerprint scanner, to Booking Pro so
+a kiosk, a turnstile, or a biometric face/fingerprint scanner, to Zendiva so
 that when someone arrives, you can look up their membership and let them in.
 
 The flow is two steps: **resolve**, then **check in**.

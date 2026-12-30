@@ -1,30 +1,30 @@
 ---
-name: booking-pro-api
+name: zendiva-api
 description: >-
-  Use this skill whenever you need to interact with the Booking Pro API - to
+  Use this skill whenever you need to interact with the Zendiva API - to
   read a service business's availability, catalog, contacts, bookings,
   gift cards, packages, or memberships, or to create/cancel/reschedule
   appointments, manage contacts, and check members in (kiosk, turnstile,
-  biometric device) programmatically. Booking Pro is a SaaS for salons,
+  biometric device) programmatically. Zendiva is a SaaS for salons,
   barbershops, spas, gyms, and wellness studios. Trigger on: "book an
   appointment", "check availability", "create a contact", "list bookings",
-  "check a member in", "Booking Pro API", "bp_sk_" keys.
+  "check a member in", "Zendiva API", "bp_sk_" keys.
 license: Proprietary
 metadata:
-  homepage: https://developers.bookingpro.ai
-  repository: https://github.com/Automate-Anything/bookingpro-api-docs
+  homepage: https://developers.zendiva.com
+  repository: https://github.com/Automate-Anything/zendiva-api-docs
 ---
 
-# Booking Pro API
+# Zendiva API
 
-You can operate a Booking Pro account programmatically over its REST API. This
+You can operate a Zendiva account programmatically over its REST API. This
 one file tells you everything you need: how to authenticate, the conventions,
 the full endpoint catalog, and where to find deeper detail. It is written to the
 open [agentskills.io](https://agentskills.io) format, so it installs into Claude,
 Cursor, Codex, GitHub Copilot, Gemini, and any agent that reads an `AGENTS.md`
 or a skills directory. Install instructions are at the end.
 
-## What Booking Pro is
+## What Zendiva is
 
 A booking + point-of-sale platform for service businesses (salons, barbershops,
 spas, gyms, wellness studios). Through this API you can read a business's
@@ -40,7 +40,7 @@ Every request needs an API key sent as a bearer token:
 Authorization: Bearer bp_sk_live_xxxxxxxxxxxx
 ```
 
-Keys are minted by an account owner/admin in the Booking Pro dashboard under
+Keys are minted by an account owner/admin in the Zendiva dashboard under
 **Settings -> Developers**. A key is bound to ONE company and carries a set of
 scopes plus a location scope. A key is a robot credential, not a logged-in user:
 it can only do what its scopes allow. Never put a live key in client-side or
@@ -85,7 +85,7 @@ the account owner to mint a key with exactly the scopes your integration needs.
 
 Every endpoint in `v1`. Each is fully specified (parameters, request body,
 response) in `reference/endpoints.md` in this skill, and rendered with an
-interactive playground at https://developers.bookingpro.ai.
+interactive playground at https://developers.zendiva.com.
 
 | Method | Path | Summary |
 | --- | --- | --- |
@@ -163,11 +163,11 @@ de-duplicated: if the contact already exists it is returned, not duplicated.
 
 ## Where to find more
 
-- **Live interactive docs + playground**: https://developers.bookingpro.ai
+- **Live interactive docs + playground**: https://developers.zendiva.com
 - **Full endpoint detail**: `reference/endpoints.md` in this skill.
-- **OpenAPI contract**: https://raw.githubusercontent.com/Automate-Anything/bookingpro-api-docs/main/openapi.yaml (or https://developers.bookingpro.ai/openapi.yaml)
-- **Guides** (quickstart, auth, errors, pagination, idempotency, versioning, members, AI agents): the `docs/` folder of https://github.com/Automate-Anything/bookingpro-api-docs
-- **LLM indexes**: https://developers.bookingpro.ai/llms.txt (compact) and https://developers.bookingpro.ai/llms-full.txt (every page concatenated for a context window). Append `.md` to any docs page URL for its Markdown.
+- **OpenAPI contract**: https://raw.githubusercontent.com/Automate-Anything/zendiva-api-docs/main/openapi.yaml (or as JSON: https://api.bookingpro.ai/api/v1/openapi.json)
+- **Guides** (quickstart, auth, errors, pagination, idempotency, versioning, members, AI agents): the `docs/` folder of https://github.com/Automate-Anything/zendiva-api-docs
+- **LLM indexes**: https://developers.zendiva.com/llms.txt (compact) and https://developers.zendiva.com/llms-full.txt (every page concatenated for a context window). Append `.md` to any docs page URL for its Markdown.
 
 ## How to install this skill
 
@@ -175,10 +175,10 @@ This skill is a folder (`SKILL.md` + `reference/endpoints.md`). Give it to your
 agent one of these ways:
 
 - **Pull it from the public repo** (no download): point your agent at
-  https://raw.githubusercontent.com/Automate-Anything/bookingpro-api-docs/main/skill/SKILL.md and tell it to read that file plus
-  https://raw.githubusercontent.com/Automate-Anything/bookingpro-api-docs/main/skill/reference/endpoints.md. That is enough to use the API.
-- **Download the bundle**: https://developers.bookingpro.ai/skill/booking-pro-api.zip , unzip it, then:
-  - **Claude / Claude Code**: drop the `booking-pro-api` folder into your
+  https://raw.githubusercontent.com/Automate-Anything/zendiva-api-docs/main/skill/SKILL.md and tell it to read that file plus
+  https://raw.githubusercontent.com/Automate-Anything/zendiva-api-docs/main/skill/reference/endpoints.md. That is enough to use the API.
+- **Download the bundle**: https://developers.zendiva.com/skill/zendiva-api.zip , unzip it, then:
+  - **Claude / Claude Code**: drop the `zendiva-api` folder into your
     `.claude/skills/` directory (project or `~/.claude/skills/`). It loads by
     its `name` and `description`.
   - **Cursor**: put `SKILL.md`'s content into a `.cursor/rules/` rule, or add
@@ -192,4 +192,4 @@ agent one of these ways:
   your `bp_sk_live_...` key, and ask it to call the API.
 
 Once installed, the agent has everything it needs to authenticate and call the
-Booking Pro API correctly.
+Zendiva API correctly.

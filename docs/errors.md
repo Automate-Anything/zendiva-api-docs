@@ -40,7 +40,7 @@ Every error response uses the same JSON envelope and an appropriate HTTP status:
 slot was taken between your availability check and your write. The error carries
 `alternatives`, up to 3 of the next open slots for the same service and staff member,
 so you can offer the customer another time right away (or re-fetch
-[availability](https://developers.bookingpro.ai/docs/api-reference/availability/getAvailability) for more). Do not
+[availability](https://developers.zendiva.com/docs/api-reference/availability/getAvailability) for more). Do not
 blindly retry. A failed reschedule changes nothing: the original appointment stays.
 
 ## Booking window and upcoming limit (`upcoming_limit_reached`)
@@ -52,7 +52,7 @@ can give clients with a tag (for example VIP) a different limit and a longer boo
 have 3 upcoming appointments. To book another, change or cancel one first."). Offer to move
 or cancel one of their appointments instead of retrying. A date past the client's window is
 `422 booking_rule_violation`. Pass the client's `contact_id`, `phone` or `email` to
-[availability](https://developers.bookingpro.ai/docs/api-reference/availability/getAvailability) to see their own window
+[availability](https://developers.zendiva.com/docs/api-reference/availability/getAvailability) to see their own window
 and `booking_window.upcoming_limit_reached` before you book.
 
 ## Locations in different currencies (`currency_mismatch`)

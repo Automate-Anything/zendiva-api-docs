@@ -240,7 +240,7 @@ never returned were removed from the spec (`Service.category`, `Location.slug`,
 
 ## 2026-09: v1 launch
 
-The first public version of the Booking Pro API:
+The first public version of the Zendiva API:
 
 - **General**: `GET /ping`.
 - **Availability**: `GET /availability`.

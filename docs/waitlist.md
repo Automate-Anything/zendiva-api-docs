@@ -6,7 +6,7 @@ When the day a customer wants is full, put them on the waitlist. They are texted
 
 `GET /availability` came back empty for the day your customer wants, or every time
 left is wrong for them. Instead of ending the conversation, offer the waitlist, the
-same way the business's own booking page does: Booking Pro watches the calendar and,
+same way the business's own booking page does: Zendiva watches the calendar and,
 the moment a matching opening appears (a cancellation, a reschedule, new hours), texts
 the customer a one-tap link to take it. With `auto_book_ok: true` (and a location that
 allows it) it books the opening for them and tells them.
