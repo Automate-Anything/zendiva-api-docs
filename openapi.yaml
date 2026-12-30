@@ -698,10 +698,22 @@ paths:
                   add_card_url_expires_at: { type: [string, "null"], format: date-time }
                   contact_id: { type: [string, "null"], format: uuid }
         "201":
-          description: The created booking.
+          description: >
+            The created booking. Or, when the service has "Clients can have only one upcoming"
+            on and this client already has one coming up at the location: that booking, MOVED
+            to the time you asked (the same booking id, nothing new is booked), with
+            `moved: true`, `moved_from_booking_id` and `moved_from_start` (where it was). Tell
+            the client it was moved, for example "I moved your Consult to Tuesday at 2:00 PM".
           content:
             application/json:
-              schema: { $ref: "#/components/schemas/Booking" }
+              schema:
+                allOf:
+                  - { $ref: "#/components/schemas/Booking" }
+                  - type: object
+                    properties:
+                      moved: { type: boolean, description: "Only present (true) when an existing booking was moved instead of creating one." }
+                      moved_from_booking_id: { type: string, format: uuid, description: "The booking that was moved (the same as id)." }
+                      moved_from_start: { type: string, format: date-time, description: "Where that booking was before the move." }
         "401": { $ref: "#/components/responses/Unauthorized" }
         "403": { $ref: "#/components/responses/Forbidden" }
         "409": { $ref: "#/components/responses/Conflict" }
@@ -2409,6 +2421,7 @@ components:
         client_stays_in_room: { type: boolean, description: "True when the customer keeps their room during the waiting period (nobody else is put in it). False when the room is freed during the wait, or the service has no wait." }
         staff_needed: { type: integer, minimum: 0, maximum: 6, example: 1, description: "Staff members one booking of this service needs at the same time (a couples massage = 2). 0 = a self-serve service (equipment such as recovery boots): nobody is assigned, `technician_id` is ignored, times come from the location hours and how many of its machines are free, and it must be booked on its own. `GET /availability` only returns a time when that many staff members who do the service are free together (and, when the business uses rooms, a room has that many places). `POST /bookings` then books all of them: the returned booking is the customer's appointment, worked by `staff_needed` staff members, with the price split evenly between them." }
         rebook_after_weeks: { type: integer, nullable: true, minimum: 1, maximum: 104, example: 5, description: "How often clients usually come back for this service, in weeks, as the business set it (for example a laser treatment every 5 weeks). Use it to remind a client when their next visit is due. Null when the business has not set it." }
+        one_upcoming_per_client: { type: boolean, example: false, description: "A client can hold only one upcoming booking of this service at the location. Booking it again for a client who already has one coming up MOVES that booking to the new time (POST /bookings answers with `moved_from_start`) instead of booking a second one." }
         price_cents: { type: integer, nullable: true, description: "This location's price in minor units (cents) of `currency`. Null when the price is set at checkout." }
         currency: { type: string, example: "USD", description: "Uppercase ISO 4217 code of the currency every `_cents` field on this object is in (minor units, 2 decimals). Each location has its own currency, so check it rather than assuming USD; a Mexican location is MXN." }
         suggested_addons:
